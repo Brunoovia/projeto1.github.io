@@ -1,0 +1,17 @@
+/* style.css - ajustes mínimos do layout */
+/* Comentários explicativos: usar CSS apenas para organização visual básica.
+   A maior parte do layout é controlada pelo Bootstrap (CDN). */
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* pequenas margens nos artigos de produtos */
+article {
+  margin-bottom: 1rem;
+}
