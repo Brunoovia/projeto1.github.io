@@ -1,39 +1,91 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <title>Produtos - MiniMercado Bom Preço</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Produtos - MiniMercado Bom Preço</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>MiniMercado Bom Preço</h1>
-        <nav>
-            <a href="index.html">Início</a> |
-            <a href="produtos.html">Produtos</a> |
-            <a href="servicos.html">Serviços</a> |
-            <a href="contato.html">Contato</a>
-        </nav>
-    </header>
+  <header class="bg-light p-3">
+    <div class="container">
+      <h1>MiniMercado Bom Preço</h1>
+      <nav aria-label="Menu principal">
+        <a href="index.html">Início</a> |
+        <a href="produtos.html">Produtos</a> |
+        <a href="servicos.html">Serviços</a> |
+        <a href="cadastro.html">Cadastro</a> |
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <h2>Nossos Produtos</h2>
+  <main class="container my-4" role="main">
+    <h2>Produtos</h2>
 
-        <h3>Bebidas</h3>
-        <p><img src="https://via.placeholder.com/150" alt="Refrigerante"> Refrigerante - R$ 6,00</p>
-        <p><img src="https://via.placeholder.com/150" alt="Suco"> Suco Natural - R$ 8,00</p>
+    <h3>Bebidas</h3>
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <article aria-labelledby="bebida1">
+          <img src="https://via.placeholder.com/300" alt="Garrafa de refrigerante" class="img-fluid">
+          <h4 id="bebida1">Refrigerante 2L</h4>
+          <p>Refrigerante sabor cola - 2 litros. R$ 6,00</p>
+        </article>
+      </div>
+      <div class="col-md-6">
+        <article aria-labelledby="bebida2">
+          <img src="https://via.placeholder.com/300" alt="Garrafa de suco natural" class="img-fluid">
+          <h4 id="bebida2">Suco Natural 1L</h4>
+          <p>Suco natural de laranja - 1 litro. R$ 8,00</p>
+        </article>
+      </div>
+    </div>
 
-        <h3>Higiene</h3>
-        <p><img src="https://via.placeholder.com/150" alt="Sabonete"> Sabonete - R$ 2,50</p>
-        <p><img src="https://via.placeholder.com/150" alt="Shampoo"> Shampoo - R$ 12,00</p>
+    <h3>Higiene</h3>
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <article aria-labelledby="higiene1">
+          <img src="https://via.placeholder.com/300" alt="Pacote de sabonetes" class="img-fluid">
+          <h4 id="higiene1">Sabonete</h4>
+          <p>Sabonete em barra - unidade. R$ 2,50</p>
+        </article>
+      </div>
+      <div class="col-md-6">
+        <article aria-labelledby="higiene2">
+          <img src="https://via.placeholder.com/300" alt="Frasco de shampoo" class="img-fluid">
+          <h4 id="higiene2">Shampoo 350ml</h4>
+          <p>Shampoo para todos os tipos de cabelo. R$ 12,00</p>
+        </article>
+      </div>
+    </div>
 
-        <h3>Alimentos</h3>
-        <p><img src="https://via.placeholder.com/150" alt="Arroz"> Arroz 5kg - R$ 25,00</p>
-        <p><img src="https://via.placeholder.com/150" alt="Feijão"> Feijão 1kg - R$ 8,00</p>
-    </main>
+    <h3>Alimentos</h3>
+    <div class="row mb-3">
+      <div class="col-md-6">
+        <article aria-labelledby="alimento1">
+          <img src="https://via.placeholder.com/300" alt="Pacote de arroz 5kg" class="img-fluid">
+          <h4 id="alimento1">Arroz 5kg</h4>
+          <p>Arroz tipo 1 - 5 kg. R$ 25,00</p>
+        </article>
+      </div>
+      <div class="col-md-6">
+        <article aria-labelledby="alimento2">
+          <img src="https://via.placeholder.com/300" alt="Pacote de feijão 1kg" class="img-fluid">
+          <h4 id="alimento2">Feijão 1kg</h4>
+          <p>Feijão carioca - 1 kg. R$ 8,00</p>
+        </article>
+      </div>
+    </div>
+  </main>
 
-    <footer>
-        <p>MiniMercado Bom Preço © 2025 - Todos os direitos reservados.</p>
-        <p>Contato: minimercado@email.com</p>
-    </footer>
+  <footer class="bg-light text-center p-3">
+    <div class="container">
+      <p>MiniMercado Bom Preço © 2025 - Autor: Bruno Viana</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
